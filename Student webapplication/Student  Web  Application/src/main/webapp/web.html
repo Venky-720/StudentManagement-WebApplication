@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Management Dashboard</title>
+<style>
+    body {
+        font-family: Arial, sans-serif; 
+        margin: 20px; 
+        text-align: center;
+    }
+    h1 {
+        color: #333;
+    }
+    .option-link {
+        display: inline-block; 
+        padding: 10px 20px; 
+        margin: 15px; 
+        background-color: #007bff; /* Blue for a modern look */
+        color: white; 
+        text-decoration: none; 
+        border-radius: 5px; 
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s;
+    }
+    .option-link:hover {
+        background-color: #0056b3;
+    }
+</style>
+</head>
+<body>
+
+<h1>Welcome to the Student Portal</h1>
+<p>Select an action below:</p>
+
+<a href="index.jsp" class="option-link">
+    <i class="fas fa-user-plus"></i> Register New Student (Insert)
+</a>
+
+<a href="update.jsp" class="option-link">
+    <i class="fas fa-list"></i> View Student List (Select/Update/Delete)
+</a>
+
+<a href="login.jsp" class="option-link">
+    <i class="fas fa-sign-in-alt"></i> Login
+</a>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</body>
+</html>
